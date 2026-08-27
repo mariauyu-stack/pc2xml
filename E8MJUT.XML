@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- MJUT -->
+<!-- Información del pedido de materiales y herramientas. -->
+
+<pedido fecha="2026-03-12">
+
+    <!-- Información del cliente -->
+    <cliente>
+        <nombre>José Antonio</nombre>
+        <apellidos>García Soto</apellidos>
+    </cliente>
+
+    <!-- Dirección de entrega -->
+    <direccionEnvio>
+        <calle>4a Calle</calle>
+        <numero>16-42</numero>
+        <zona>3</zona>
+        <ciudad>Escuintla</ciudad>
+        <codigoPostal>05001</codigoPostal>
+
+        <receptor> maria jose </receptor>
+    </direccionEnvio>
+
+    <!-- Dirección de facturación -->
+    <direccionFacturacion>
+        <calle>4a Calle</calle>
+        <numero>16-42</numero>
+        <zona>3</zona>
+        <ciudad>Escuintla</ciudad>
+        <codigoPostal>05001</codigoPostal>
+    </direccionFacturacion>
+
+    <!-- Productos solicitados -->
+    <productos>
+
+        <!-- Cinco bolsas de cemento -->
+        <producto codigo="CEM-425" cantidad="5">
+            <nombre>Cemento</nombre>
+            <precio moneda="GTQ">82.50</precio>
+            <peso unidad="kg">42.5</peso>
+        </producto>
+
+        <!-- Diez tubos de PVC -->
+        <producto codigo="PVC-050" cantidad="10">
+            <nombre>Tubo PVC</nombre>
+            <precio moneda="GTQ">18.90</precio>
+            <diametro unidad="pulgadas">0.5</diametro>
+        </producto>
+
+        <!-- Un taladro eléctrico -->
+        <producto codigo="TAL-E500" cantidad="1">
+            <nombre>Taladro</nombre>
+            <precio moneda="GTQ">650.00</precio>
+            <potencia unidad="W">500</potencia>
+            <alimentacion>eléctrica</alimentacion>
+        </producto>
+
+    </productos>
+
+    <observaciones>
+        El pedido debe entregarse el próximo sábado.
+    </observaciones>
+
+</pedido>

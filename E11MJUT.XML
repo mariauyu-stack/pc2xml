@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- NJUT -->
+
+<pedido fecha="2011-09-15" prioridad="urgente">
+
+    <!-- Información del cliente -->
+    <cliente>
+        <nombre>Roberto</nombre>
+        <apellidos>Movilla</apellidos>
+    </cliente>
+
+    <!-- Dirección de entrega -->
+    <direccionEnvio>
+        <ciudad>Albacete</ciudad>
+        <calle>Plaza de la Duquesa</calle>
+        <numero>12</numero>
+        <codigoPostal>05020</codigoPostal>
+
+        <receptor>maria jose </receptor>
+    </direccionEnvio>
+
+    <!-- Dirección de facturación -->
+    <direccionFacturacion>
+        <calle>General Ricardos</calle>
+        <numero>56</numero>
+        <ciudad>Madrid</ciudad>
+        <codigoPostal>28055</codigoPostal>
+    </direccionFacturacion>
+
+    <productos>
+
+        <!-- Cortadora de césped -->
+        <producto codigo="872-AA" cantidad="1">
+            <nombre>Cortadora de césped</nombre>
+            <precio moneda="EUR">148.95</precio>
+            <alimentacion>eléctrica</alimentacion>
+            <observacion>
+                El cliente solicita un modelo eléctrico y no uno de gasolina.
+            </observacion>
+        </producto>
+
+        <!-- Tres podadoras -->
+        <producto codigo="926-FH" cantidad="3">
+            <nombre>Podadora</nombre>
+            <precio moneda="EUR">7.98</precio>
+        </producto>
+
+    </productos>
+
+    <observaciones>
+        El pedido es urgente porque el césped está muy alto.
+    </observaciones>
+
+</pedido>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- MJUT-->
+<!-- se corrigieron las etiquetas que no estaban bien cerradas y agregue cuatro vehiculos-->
+
+<vehiculos>
+
+    <!-- Vehículos terrestres -->
+    <terrestres>
+
+        <!-- Vehículo terrestre 1 -->
+        <vehiculo>bicicleta</vehiculo>
+
+        <!-- Vehículo terrestre 2 -->
+        <vehiculo>coche</vehiculo>
+
+        <!-- Vehículo terrestre 3 -->
+        <vehiculo>tractor</vehiculo>
+
+        <!-- Vehículo terrestre  -->
+        <vehiculo>motocicleta</vehiculo>
+
+        <!-- Vehículo terrestre  -->
+        <vehiculo>autobús</vehiculo>
+
+    </terrestres>
+
+    <!-- Vehículos acuáticos -->
+    <acuaticos>
+
+        <!-- Vehículo acuático  -->
+        <vehiculo>canoa</vehiculo>
+
+        <!-- Vehículo acuático  -->
+        <vehiculo>lancha</vehiculo>
+
+    </acuaticos>
+
+    <!-- Vehículos aéreos -->
+    <aereos>
+
+        <!-- Vehículo aéreo  -->
+        <vehiculo>avioneta</vehiculo>
+
+        <!-- Vehículo aéreo  -->
+        <vehiculo>helicóptero</vehiculo>
+
+        <!-- Vehículo aéreo  -->
+        <vehiculo>avión</vehiculo>
+
+    </aereos>
+
+</vehiculos>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- MJUT-->
+<!-- Información del pedido realizado. -->
+
+<pedido numero="PED-001" fecha="2026-08-20" prioridad="urgente">
+
+    <!-- Información del cliente -->
+    <cliente>
+        <nombre>Carlos</nombre>
+        <apellidos>Méndez López</apellidos>
+    </cliente>
+
+    <!-- Dirección donde se entregará el pedido -->
+    <direccionEnvio>
+        <calle>Avenida Reforma</calle>
+        <numero>45</numero>
+        <zona>10</zona>
+        <ciudad>Ciudad de Guatemala</ciudad>
+        <codigoPostal>01010</codigoPostal>
+
+        <receptor>maria jose</receptor>
+    </direccionEnvio>
+
+    <!-- Dirección utilizada para la factura -->
+    <direccionFacturacion>
+        <calle>12 Calle</calle>
+        <numero>8-25</numero>
+        <zona>7</zona>
+        <ciudad>Ciudad de Guatemala</ciudad>
+        <codigoPostal>01007</codigoPostal>
+    </direccionFacturacion>
+
+    <!-- Productos solicitados -->
+    <productos>
+
+        <!-- Computadora portatil -->
+        <producto codigo="LP-2450" cantidad="1">
+            <nombre>Computadora portátil</nombre>
+            <caracteristicas>
+                <memoriaRAM unidad="GB">16</memoriaRAM>
+                <almacenamiento tipo="SSD" unidad="GB">512</almacenamiento>
+            </caracteristicas>
+            <precio moneda="GTQ">6850.00</precio>
+        </producto>
+
+        <!-- Memorias USB -->
+        <producto codigo="USB-064" cantidad="2">
+            <nombre>Memoria USB</nombre>
+            <capacidad unidad="GB">64</capacidad>
+            <precio moneda="GTQ">75.50</precio>
+        </producto>
+
+    </productos>
+
+    <observaciones>
+        Necesita recibir el pedido lo antes posible porque comenzará un nuevo trabajo.
+    </observaciones>
+
+</pedido>

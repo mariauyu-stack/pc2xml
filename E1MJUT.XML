@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- MJUT -->
+<!-- se corrigio los errores de sintaxis y agregamos 8 frutas mas-->
+
+<frutas>
+
+    <!-- Primera fruta -->
+    <fruta>
+        <nombre>cereza</nombre>
+    </fruta>
+
+    <!-- Segunda fruta -->
+    <fruta>
+        <nombre>naranja</nombre>
+    </fruta>
+
+    <!-- Tercera fruta  -->
+    <fruta>
+        <nombre>manzana</nombre>
+    </fruta>
+
+    <!-- Cuarta fruta  -->
+    <fruta>
+        <nombre>banana</nombre>
+    </fruta>
+
+    <!-- Quinta fruta  -->
+    <fruta>
+        <nombre>fresa</nombre>
+    </fruta>
+
+    <!-- Sexta fruta  -->
+    <fruta>
+        <nombre>uva</nombre>
+    </fruta>
+
+    <!-- Séptima fruta  -->
+    <fruta>
+        <nombre>mango</nombre>
+    </fruta>
+
+    <!-- Octava fruta  -->
+    <fruta>
+        <nombre>piña</nombre>
+    </fruta>
+
+    <!-- Novena fruta  -->
+    <fruta>
+        <nombre>sandía</nombre>
+    </fruta>
+
+    <!-- Décima fruta  -->
+    <fruta>
+        <nombre>papaya</nombre>
+    </fruta>
+
+</frutas>

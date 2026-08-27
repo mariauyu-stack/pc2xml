@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- MJUT -->
+<!-- se corrigio la declaracion xml y se creo un elemento raiz y se cerraron correctamente 
+los elementos triangulos y se agregaron 7 mas -->
+<triangulos>
+
+    <!-- Triángulo  1 -->
+    <triangulo base="7" altura="5"></triangulo>
+
+    <!-- Triángulo  2 -->
+    <triangulo base="2" altura="6"></triangulo>
+
+    <!-- Triángulo  3 -->
+    <triangulo base="3" altura="3"></triangulo>
+
+    <!-- Triángulo  1 -->
+    <triangulo base="4" altura="5"></triangulo>
+
+    <!-- Triángulo  2 -->
+    <triangulo base="6" altura="8"></triangulo>
+
+    <!-- Triángulo  3 -->
+    <triangulo base="9" altura="4"></triangulo>
+
+    <!-- Triángulo  4 -->
+    <triangulo base="5" altura="7"></triangulo>
+
+    <!-- Triángulo  5 -->
+    <triangulo base="8" altura="6"></triangulo>
+
+    <!-- Triángulo  6 -->
+    <triangulo base="10" altura="5"></triangulo>
+
+    <!-- Triángulo  7 -->
+    <triangulo base="12" altura="9"></triangulo>
+
+</triangulos>

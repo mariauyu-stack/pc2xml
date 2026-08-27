@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--MJUT-->
+<!-- Información del pedido electrodomésticos. -->
+
+<pedido fecha="2026-07-18">
+
+    <!-- Información del cliente -->
+    <cliente>
+        <nombre>Ricardo</nombre>
+        <apellidos>Morales Díaz</apellidos>
+    </cliente>
+
+    <!-- Dirección de entrega -->
+    <direccionEnvio>
+        <calle>3a Avenida</calle>
+        <numero>7-55</numero>
+        <zona>2</zona>
+        <ciudad>Mixco</ciudad>
+        <codigoPostal>01057</codigoPostal>
+
+        <receptor>maria jose </receptor>
+    </direccionEnvio>
+
+    <!-- Dirección de facturacin -->
+    <direccionFacturacion>
+        <calle>8a Calle</calle>
+        <numero>10-22</numero>
+        <zona>1</zona>
+        <ciudad>Mixco</ciudad>
+        <codigoPostal>01057</codigoPostal>
+    </direccionFacturacion>
+
+    <!-- Productos solicitados -->
+    <productos>
+
+        <!-- Refrigeradora -->
+        <producto codigo="REF-140G" cantidad="1">
+            <nombre>Refrigeradora</nombre>
+            <precio moneda="GTQ">4850.00</precio>
+            <capacidad unidad="pies3">14</capacidad>
+            <color>gris</color>
+        </producto>
+
+        <!-- Horno microondas -->
+        <producto codigo="MIC-1000" cantidad="1">
+            <nombre>Microondas</nombre>
+            <precio moneda="GTQ">950.00</precio>
+            <potencia unidad="W">1000</potencia>
+            <color>negro</color>
+        </producto>
+
+    </productos>
+
+    <!-- Horario  -->
+    <entrega>
+        <horario>mañana</horario>
+    </entrega>
+
+</pedido>
